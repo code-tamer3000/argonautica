@@ -369,29 +369,7 @@ export default function ExpeditionSection() {
             }}>
               Экспедиция «Искусство посылания{' '}
               <span style={{ color: C.zolotoYar }}>на&nbsp;Хер</span>»
-              <sup style={{
-                fontFamily: "'Lora', serif", fontStyle: 'italic', fontWeight: 400,
-                fontSize: '0.38em', color: C.zolotoYar, marginLeft: 6, letterSpacing: 0,
-                verticalAlign: 'super',
-              }}>*</sup>
             </h2>
-            <p style={{
-              fontFamily: "'Lora', serif", fontStyle: 'italic', fontWeight: 400,
-              fontSize: 15, lineHeight: 1.45, color: C.kostDim,
-              margin: '0 auto 24px', maxWidth: '32ch',
-            }}>
-              * Текущая экспедиция посвящена различению.
-            </p>
-
-            <div style={{
-              fontFamily: "'Onest', sans-serif", fontWeight: 500,
-              fontSize: 16, lineHeight: 1.55, color: C.kostYar,
-              margin: '0 auto 40px', maxWidth: '28ch',
-            }}>
-              Экспедиция началась.<br />
-              Пока стоим в точке баланса.<br />
-              Вход открыт до 22.11
-            </div>
           </FadeSection>
 
           {!ENROLLMENT_OPEN && (
@@ -453,13 +431,12 @@ export default function ExpeditionSection() {
               <div style={{
                 marginTop: 'clamp(22px,3vw,28px)', paddingTop: 'clamp(22px,3vw,28px)',
                 borderTop: '1px solid rgba(194,154,72,0.18)',
-                display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', justifyContent: 'center',
+                display: 'flex', flexDirection: 'column', gap: 8, alignItems: 'center', justifyContent: 'center',
                 fontFamily: "'Onest', sans-serif", fontSize: 13, fontWeight: 600,
                 letterSpacing: 1, textTransform: 'uppercase', color: C.zolotoYar,
               }}>
-                <span>Старт 17.11</span>
-                <span style={{ width: 16, height: 1, background: C.zoloto, opacity: 0.5 }} />
-                <span>Финиш 22.12</span>
+                <span>Открываем предзапись на экспедицию</span>
+                <span>Старт — 25 января</span>
               </div>
             </div>
           </FadeSection>}
@@ -556,7 +533,7 @@ export default function ExpeditionSection() {
                 }}
                 onMouseEnter={e => { e.currentTarget.style.background = C.zolotoYar }}
                 onMouseLeave={e => { e.currentTarget.style.background = C.zoloto }}
-              >Записаться в Telegram →</a>
+              >Предзапись в Telegram →</a>
               <p style={{
                 fontFamily: "'Onest', sans-serif", fontSize: 12, color: C.ghost,
                 margin: '16px auto 0', maxWidth: 360,
