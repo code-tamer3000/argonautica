@@ -388,9 +388,8 @@ export default function ExpeditionSection() {
               fontSize: 16, lineHeight: 1.55, color: C.kostYar,
               margin: '0 auto 40px', maxWidth: '28ch',
             }}>
-              Экспедиция началась.<br />
-              Пока стоим в точке баланса.<br />
-              Вход открыт до 22.11
+              Открываем предзапись на экспедицию.<br />
+              Старт — 25 января.
             </div>
           </FadeSection>
 
@@ -556,7 +555,7 @@ export default function ExpeditionSection() {
                 }}
                 onMouseEnter={e => { e.currentTarget.style.background = C.zolotoYar }}
                 onMouseLeave={e => { e.currentTarget.style.background = C.zoloto }}
-              >Записаться в Telegram →</a>
+              >Предзапись в Telegram →</a>
               <p style={{
                 fontFamily: "'Onest', sans-serif", fontSize: 12, color: C.ghost,
                 margin: '16px auto 0', maxWidth: 360,
